@@ -1,7 +1,7 @@
 # Historical VaR Backtesting Framework
-A CME-focused risk-validation project that computes 1-day 99% Historical VaR, compares it with Filtered Historical Simulation, and backtests both using standard regulatory tests.
+A CME-focused risk-validation project that computes 1-day 99% Historical VaR, compares it with Filtered Historical Simulation, and backtests both using standard regulatory tests.//
 
-Scope
+#Scope
 Assets: S&P 500 proxy, WTI crude, gold, 10Y Treasury proxy.
 Methods: Historical VaR, Expected Shortfall, Filtered Historical Simulation.
 Validation: Kupiec POF, Christoffersen independence, Basel traffic light.
