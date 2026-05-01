@@ -1,36 +1,3 @@
-[cite: 1]
-
----
-
-## 📊 Methodology & Results
-The framework tests the hypothesis that standard Historical Simulation often underestimates "fat-tail" risks in commodity markets like WTI.
-
-**Recent Backtest Summary (250-day window):**
-| Asset | Actual Breaches | Expected | p-value | Status |
-| :--- | :--- | :--- | :--- | :--- |
-| **SP500** | 2 | 2.5 | 0.78 | **GREEN** |
-| **WTI** | 8 | 2.5 | 0.02 | **RED** |
-
-*Note: The "RED" status for WTI highlights the need for volatility-adjusted models (EWMA/GARCH) in the energy sector[cite: 1].*
-
----
-
-## 💡 Industry Note
-This project uses public proxies for demonstration purposes. In a production environment (such as **CME Group** operations), this engine is designed to be integrated with **CME Settlement Data** and **SPAN margin methodologies** for real-time risk monitoring[cite: 1].
-
----
-
-### Pro-Tips for your GitHub:
-1.  **Add a "Results" Screenshot:** If you have a chart from your Jupyter Notebook showing VaR breaches, save it as an image and embed it in the README. Recruiters love visuals.
-2.  **The License:** Even for a personal project, adding an **MIT License** file makes it look like a professional open-source contribution.
-3.  **The "Why":** In your LinkedIn post or README, emphasize that you chose **WTI and 10Y Treasuries** specifically because they are the "bread and butter" of CME's daily volume[cite: 1].
-
-**Does this structure feel like something you'd be proud to show a consultant teamTo make your `README.md` professional enough for a **CME Group** recruiter, you need to move away from a "wall of text" and toward a structured "Technical Documentation" style. Since you are applying for a **Consultancy** role, the readability and organization of your documentation are just as important as the code itself.
-
-Here is a template you can copy and paste into your `README.md` file on GitHub.
-
----
-
 # Historical Value at Risk (VaR) Backtesting Framework
 
 ![Python](https://img.shields.io/badge/python-3.9+-blue.svg) ![License](https://img.shields.io/badge/license-MIT-green.svg) ![Finance](https://img.shields.io/badge/focus-Quantitative%20Risk-gold.svg)
